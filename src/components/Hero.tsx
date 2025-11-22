@@ -16,7 +16,7 @@ export function Hero() {
 
             <div className="container relative z-20 px-4 md:px-6 text-center text-white">
                 <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold tracking-tight mb-8 animate-in fade-in slide-in-from-bottom-4 duration-1000 drop-shadow-lg">
-                    Excelência jurídica para proteger seus direitos com segurança e confiança.
+                    Excelência jurídica.
                 </h1>
                 <p className="text-lg md:text-xl lg:text-2xl text-gray-100 max-w-3xl mx-auto mb-10 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200 font-light tracking-wide drop-shadow-md">
                     Atuação estratégica, moderna e comprometida em oferecer soluções jurídicas claras, eficientes e alinhadas às suas necessidades.
