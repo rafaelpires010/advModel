@@ -85,7 +85,7 @@ export function Footer() {
                             </li>
                             <li className="flex items-start gap-3">
                                 <span className="font-semibold text-white min-w-[70px]">Email:</span>
-                                <span>rafapires2210@gmail.com</span>
+                                <span>contato@thiagoalcantaraadv.com.br</span>
                             </li>
                             <li className="flex items-start gap-3">
                                 <span className="font-semibold text-white min-w-[70px]">Horário:</span>
